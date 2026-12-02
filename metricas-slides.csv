@@ -1,0 +1,65 @@
+alvo,particao_h,modelo,estado,n,mae,mse
+sucesso_2xx,18,Lag 1h,avaliado,3,296.7454798331015,101187.88225804266
+sucesso_2xx,18,Lag 3h,avaliado,3,1349.2072322670376,1950460.1824895884
+sucesso_2xx,18,Lag 12h,avaliado,3,6191.5994436717665,38340850.06799352
+sucesso_2xx,18,Lag 24h,histórico insuficiente,,,
+sucesso_2xx,18,Média móvel 3h,avaliado,3,801.5577190542419,703063.5982211423
+sucesso_2xx,18,Média móvel 12h,avaliado,3,3677.7468706536856,13584584.272314545
+sucesso_2xx,18,Média móvel 24h,histórico insuficiente,,,
+sucesso_2xx,18,Árvore de regressão,avaliado,3,1153.2795549374132,1543431.5551695393
+sucesso_2xx,36,Lag 1h,em coleta,,,
+sucesso_2xx,36,Lag 3h,em coleta,,,
+sucesso_2xx,36,Lag 12h,em coleta,,,
+sucesso_2xx,36,Lag 24h,em coleta,,,
+sucesso_2xx,36,Média móvel 3h,em coleta,,,
+sucesso_2xx,36,Média móvel 12h,em coleta,,,
+sucesso_2xx,36,Média móvel 24h,em coleta,,,
+sucesso_2xx,36,Árvore de regressão,em coleta,,,
+sucesso_2xx,54,Lag 1h,em coleta,,,
+sucesso_2xx,54,Lag 3h,em coleta,,,
+sucesso_2xx,54,Lag 12h,em coleta,,,
+sucesso_2xx,54,Lag 24h,em coleta,,,
+sucesso_2xx,54,Média móvel 3h,em coleta,,,
+sucesso_2xx,54,Média móvel 12h,em coleta,,,
+sucesso_2xx,54,Média móvel 24h,em coleta,,,
+sucesso_2xx,54,Árvore de regressão,em coleta,,,
+sucesso_2xx,72,Lag 1h,em coleta,,,
+sucesso_2xx,72,Lag 3h,em coleta,,,
+sucesso_2xx,72,Lag 12h,em coleta,,,
+sucesso_2xx,72,Lag 24h,em coleta,,,
+sucesso_2xx,72,Média móvel 3h,em coleta,,,
+sucesso_2xx,72,Média móvel 12h,em coleta,,,
+sucesso_2xx,72,Média móvel 24h,em coleta,,,
+sucesso_2xx,72,Árvore de regressão,em coleta,,,
+erro_4xx_5xx,18,Lag 1h,avaliado,3,60.7510431154381,4483.111105093032
+erro_4xx_5xx,18,Lag 3h,avaliado,3,340.8066759388039,140279.06012252375
+erro_4xx_5xx,18,Lag 12h,avaliado,3,3188.762169680111,10194683.2321974
+erro_4xx_5xx,18,Lag 24h,histórico insuficiente,,,
+erro_4xx_5xx,18,Média móvel 3h,avaliado,3,186.14742698191935,41517.059894266684
+erro_4xx_5xx,18,Média móvel 12h,avaliado,3,1900.8344923504867,3644259.3781735953
+erro_4xx_5xx,18,Média móvel 24h,histórico insuficiente,,,
+erro_4xx_5xx,18,Árvore de regressão,avaliado,3,330.191933240612,168178.25072297524
+erro_4xx_5xx,36,Lag 1h,em coleta,,,
+erro_4xx_5xx,36,Lag 3h,em coleta,,,
+erro_4xx_5xx,36,Lag 12h,em coleta,,,
+erro_4xx_5xx,36,Lag 24h,em coleta,,,
+erro_4xx_5xx,36,Média móvel 3h,em coleta,,,
+erro_4xx_5xx,36,Média móvel 12h,em coleta,,,
+erro_4xx_5xx,36,Média móvel 24h,em coleta,,,
+erro_4xx_5xx,36,Árvore de regressão,em coleta,,,
+erro_4xx_5xx,54,Lag 1h,em coleta,,,
+erro_4xx_5xx,54,Lag 3h,em coleta,,,
+erro_4xx_5xx,54,Lag 12h,em coleta,,,
+erro_4xx_5xx,54,Lag 24h,em coleta,,,
+erro_4xx_5xx,54,Média móvel 3h,em coleta,,,
+erro_4xx_5xx,54,Média móvel 12h,em coleta,,,
+erro_4xx_5xx,54,Média móvel 24h,em coleta,,,
+erro_4xx_5xx,54,Árvore de regressão,em coleta,,,
+erro_4xx_5xx,72,Lag 1h,em coleta,,,
+erro_4xx_5xx,72,Lag 3h,em coleta,,,
+erro_4xx_5xx,72,Lag 12h,em coleta,,,
+erro_4xx_5xx,72,Lag 24h,em coleta,,,
+erro_4xx_5xx,72,Média móvel 3h,em coleta,,,
+erro_4xx_5xx,72,Média móvel 12h,em coleta,,,
+erro_4xx_5xx,72,Média móvel 24h,em coleta,,,
+erro_4xx_5xx,72,Árvore de regressão,em coleta,,,
