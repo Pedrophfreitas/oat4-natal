@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+work/oat4-native/
+work/oat4-src/
+outputs/coleta_NATAL/
+dados/nova-exportacao/
+work/check-*.png
+grafana_admin.txt
+*.log
