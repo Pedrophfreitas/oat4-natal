@@ -1,0 +1,11 @@
+{
+  "inicio": "2026-12-01T10:13:00-03:00",
+  "fim_amostras": "2026-12-02T16:43:56-03:00",
+  "ultima_hora_completa": "2026-12-02T16:13:00-03:00",
+  "horas_decorridas": 30,
+  "amostras_brutas": 339528,
+  "seletor_bruto": "{job=\"mecaniqa-django-api\",__name__=~\"up|mecaniqa_api_requests_(success_|error_)?total\"}",
+  "job": "mecaniqa-django-api",
+  "instancia": "127.0.0.1:8000",
+  "intervalo_segundos": 5
+}
