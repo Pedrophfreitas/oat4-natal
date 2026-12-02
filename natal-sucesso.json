@@ -1,0 +1,113 @@
+{
+  "id": null,
+  "uid": "natal-sucesso",
+  "title": "MecâniQA — Requisições com sucesso (2xx)",
+  "tags": [
+    "MecâniQA",
+    "OAT 4",
+    "Equipe NATAL"
+  ],
+  "timezone": "America/Bahia",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "30s",
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "Contagem por hora",
+      "type": "timeseries",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "mecaniqa-prom"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 10
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "custom": {
+            "axisLabel": "Requisições por hora",
+            "lineWidth": 2,
+            "spanNulls": false
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        }
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "mecaniqa-prom"
+          },
+          "editorMode": "code",
+          "expr": "sum(increase(mecaniqa_api_requests_success_total{endpoint=\"/api/manutencoes/\"}[1h]))",
+          "legendFormat": "HTTP 2xx",
+          "range": true,
+          "interval": "1h"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Últimos 5 minutos",
+      "type": "timeseries",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "mecaniqa-prom"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 10,
+        "w": 24,
+        "h": 10
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "custom": {
+            "axisLabel": "Requisições por minuto",
+            "lineWidth": 2,
+            "spanNulls": false
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        }
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "mecaniqa-prom"
+          },
+          "editorMode": "code",
+          "expr": "sum(rate(mecaniqa_api_requests_success_total{endpoint=\"/api/manutencoes/\"}[5m])) * 60",
+          "legendFormat": "HTTP 2xx",
+          "range": true
+        }
+      ]
+    }
+  ]
+}
